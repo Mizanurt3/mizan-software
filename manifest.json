@@ -1,0 +1,26 @@
+{
+  "Mizan Photo Editor": {
+    "version": "1.0.0",
+    "url": "https://github.com/Mizanurt3/mizan-software/releases/download/photoeditor-v1.0.0/Mizan.Photo.Editor.msi"
+  },
+  "Mizan I Copy": {
+    "version": "1.0.0",
+    "url": "https://github.com/Mizanurt3/mizan-software/releases/download/icopy-v1.0.0/Mizan.I.Copy.msi"
+  },
+  "Mizan Doc Auto Filler": {
+    "version": "1.0.0",
+    "url": "https://github.com/Mizanurt3/mizan-software/releases/download/docfiller-v1.0.0/Mizan.Doc.Auto.Filler.msi"
+  },
+  "Mizan Voter Search": {
+    "version": "1.0.0",
+    "url": "https://github.com/Mizanurt3/mizan-software/releases/download/votersearch-v1.0.0/Mizan.Voter.Search.msi"
+  },
+  "Mizan Hisab App": {
+    "version": "1.0.0",
+    "url": "https://github.com/Mizanurt3/mizan-software/releases/download/hisab-v1.0.0/Mizan.Hisab.App.msi"
+  },
+  "MizanQuickSnapOCR": {
+    "version": "1.0.0",
+    "url": "https://github.com/Mizanurt3/mizan-software/releases/download/quicksnap-v1.0.0/MizanQuickSnapOCR.zip"
+  }
+}
