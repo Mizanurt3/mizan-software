@@ -15,9 +15,9 @@
     "version": "3.0.0",
     "url": "https://github.com/Mizanurt3/mizan-software/releases/download/votersearch-v3.0.0/Mizan.Voter.Search.exe"
   },
-  "Mizan Hisab App": {
-    "version": "2.0.0",
-    "url": "https://github.com/Mizanurt3/mizan-software/releases/download/hisab-v2.0.0/Mizan.Hisab.App.msi"
+  "Mizan Dokan": {
+    "version": "1.0.0",
+    "url": "https://github.com/Mizanurt3/mizan-software/releases/download/dokan-v1.0.0/Mizan.Dokan.exe"
   },
   "MizanQuickSnapOCR": {
     "version": "1.0.0",
